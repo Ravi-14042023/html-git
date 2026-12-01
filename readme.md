@@ -4,4 +4,4 @@
 - my self ravii
 - i am form rajasthan
 - i am studying in du college
-- i am 20 yearold
+- i am 20 year old
